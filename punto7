@@ -1,0 +1,59 @@
+#funciones del punto 7 
+
+def contador_de_notas(lista:list)->list:
+    numeros_sin_repetir = 0
+    bandera = False
+    contador_1 = 0
+    contador_2 = 0 
+    contador_3 = 0
+    contador_4 = 0
+    contador_5 = 0
+    contador_6 = 0
+    contador_7 = 0
+    contador_8 = 0
+    contador_9 = 0
+    contador_10 = 0
+
+
+    for i in lista:
+        for numero in i:
+            
+            if numero == 1:
+                contador_1 +=1 
+            if numero == 2:
+                contador_2 +=1
+            if numero == 3:
+                contador_3 +=1 
+            if numero == 4:
+                contador_4 +=1
+            if numero == 5:
+                contador_5 +=1
+            if numero == 6:
+                contador_6 +=1
+            if numero == 7:
+                contador_7 +=1
+            if numero == 8:
+                contador_8 +=1
+            if numero == 9:
+                contador_9 +=1
+            if numero == 10:
+                contador_10 +=1
+            else:
+                numeros_sin_repetir += numero
+
+    print(contador_1)
+    print(contador_2)
+    print(contador_3)
+    print(contador_4)
+    print(contador_5)
+    print(contador_6)
+    print(contador_7)
+    print(contador_8)
+    print(contador_9)
+    print(contador_10)
+    print(numeros_sin_repetir)
+
+
+
+
+contador_de_notas(notas_hardcode)
